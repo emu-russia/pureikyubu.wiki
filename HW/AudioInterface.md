@@ -4,7 +4,7 @@
 
 Based on US patents 6,609,977, 7,369,665.
 
-![Flipper AI Overview](AI_Overview.png)
+![Flipper AI Overview](/HW/AI_Overview.png)
 
 ![Flipper AI Details](AI_Details.png)
 
